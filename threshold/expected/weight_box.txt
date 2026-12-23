@@ -1,0 +1,4 @@
+gamma ratio (1, 3) corner limits in hundredths None 150 symmetric tiles by inverse radius [(8, 10)]
+gamma ratio (1, 1) corner limits in hundredths 247 249 symmetric tiles by inverse radius [(16, 33), (32, 10)]
+gamma ratio (331, 250) corner limits in hundredths None 300 symmetric tiles by inverse radius [(16, 8), (32, 102), (64, 18)]
+gamma ratio (663, 500) corner limits in hundredths 300 None symmetric tiles by inverse radius [(16, 1), (32, 116), (64, 63), (128, 10)]

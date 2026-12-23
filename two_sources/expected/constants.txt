@@ -1,0 +1,4 @@
+PASS  numerical inequalities. Hessian upper estimate 17423/125000 < 0.14
+PASS  core rectangle and welfare separation bound
+PASS  earnings-only selection counterexample
+PASS  dimension and one-source constants

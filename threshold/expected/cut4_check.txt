@@ -1,0 +1,7 @@
+sqrt(K) normalized second derivative at least 469/1024
+-4f normalized second derivative at least 1271/2048
+gamma 1/3 verified comparisons [(-1, '3/2')] full-square cell counts by inverse radius [(8, 16)]
+gamma 1 verified comparisons [(1, '247/100'), (-1, '249/100')] full-square cell counts by inverse radius [(16, 63), (32, 4)]
+gamma 331/250 verified comparisons [(-1, '3')] full-square cell counts by inverse radius [(16, 35), (32, 112), (64, 16)]
+gamma 663/500 verified comparisons [(1, '3')] full-square cell counts by inverse radius [(16, 32), (32, 116), (64, 44), (128, 16)]
+Independent comparison and scalar tests passed.

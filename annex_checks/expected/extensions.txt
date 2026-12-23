@@ -1,0 +1,8 @@
+PASS  total atom bound. Variance 327105/244985104 strict squared margin 85331026465/10599035539456
+PASS  separated fraction, inverse identity and list constants
+r 64 s 1 d 4097 query lower bound exceeds 2^14995
+r 210 s 3 d 5001 query lower bound exceeds 2^26883
+r 80 s 1 d 6401 query lower bound exceeds 2^25528
+r 128 s 1 d 16385 query lower bound exceeds 2^76570
+PASS  CE gap, grant, private bit and packing margins
+PASS  exact kernel example. Saturated labels 26 of 32

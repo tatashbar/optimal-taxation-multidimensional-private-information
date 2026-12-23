@@ -1,0 +1,26 @@
+m 16 accepted 0 split 120 tags 11=35 17=85
+m 32 accepted 342 split 474 tags 14=4 17=112 18=358
+m 64 accepted 3133 split 357 tags 14=4 17=98 18=255
+m 128 accepted 2457 split 191 tags 14=3 17=55 18=133
+m 256 accepted 1264 split 2 tags 17=2
+m 512 accepted 10 split 0 tags
+mass 8589934592 of 8589934592 sup scaled 497515730840 RMS scaled 2514353459 abs cell means scaled 1234840390
+abs mean scaled 251271014
+PASS  dimension 3
+m 8 accepted 0 split 35 tags 16=2 19=29 21=4
+m 16 accepted 86 split 244 tags 16=2 19=172 21=8 23=62
+m 32 accepted 2841 split 63 tags 20=46 21=14 23=3
+m 64 accepted 506 split 179 tags 20=177 21=2
+m 128 accepted 2138 split 135 tags 20=133 23=2
+m 256 accepted 1696 split 0 tags
+mass 17592186044416 of 17592186044416 sup scaled 196525634771903 RMS scaled 4462664325608 positive part scaled 38321805509
+center 38975241082908188 error 71278350874
+PASS  dimension 4
+PASS  three-source energy, heat and participation margins
+PASS  standard-wage nonattainment margins
+dimension 5 slabs 96 rectangles 7966 max denominator 1024
+dimension 6 slabs 68 rectangles 3864 max denominator 1024
+dimension 7 slabs 61 rectangles 2939 max denominator 1024
+dimension 8 slabs 56 rectangles 2468 max denominator 1024
+dimension 9 slabs 54 rectangles 2238 max denominator 1024
+PASS  scalar supersolutions including extra 1e-10 and derivative bounds

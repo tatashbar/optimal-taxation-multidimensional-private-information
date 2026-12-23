@@ -1,0 +1,6 @@
+dimension 5 slabs 96 rectangles 7966 max denominator 1024
+dimension 6 slabs 68 rectangles 3864 max denominator 1024
+dimension 7 slabs 61 rectangles 2939 max denominator 1024
+dimension 8 slabs 56 rectangles 2468 max denominator 1024
+dimension 9 slabs 54 rectangles 2238 max denominator 1024
+PASS  scalar supersolutions including extra 1e-10 and derivative bounds

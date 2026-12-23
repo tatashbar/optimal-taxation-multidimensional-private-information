@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.out
+prices/out/*.npz
+prices/out/*.json
+two_sources/enclosure/out/convexity_proof.json

@@ -1,0 +1,16 @@
+Joint policy check, n = 256 and nine quadrature nodes per bin
+q'/q^2 >= 1.5171134
+Mean of f in 0.5183355 0.5183356
+0.6281459 <= m_0 <= 0.6281460
+-0.0652680 <= m_1 <= -0.0652679
+0.0663667 <= m_2 <= 0.0663668
+-0.0065661 <= m_3 <= -0.0065660
+0.0129554 <= m_4 <= 0.0129555
+Separate CE lower = 2.197099973
+Separate CE upper = 2.197119874
+Joint policy CE lower = 2.197570597
+Unrestricted CE upper = 2.197752090
+Strict CE advantage >= 0.000450724
+Feasible utility shift before G >= 1.266776730282735
+Welfare at G=0 in -0.111072672 -0.111052514
+Welfare at G=1 in -0.301926824 -0.301872031

@@ -1,0 +1,4 @@
+X** = 2.096010, B = 4.393256; equilibria of the NOMINAL schedule:
+  p = 1.000000  X = 2.096010  welfare(one source) = -0.428032 (intended -0.428032)  nominal E[T] = 0.2500  real budget change = -0.0000  share of types at the cap = 0.000
+  p = 3.641946  X = 1.098314  welfare(one source) = -0.037724 (intended -0.428032)  nominal E[T] = 0.4132  real budget change = -3.6448  share of types at the cap = 1.000
+INDEXED schedule: every type chooses x*(theta) at every p, so X = X** and p = F'(X**) = 1 is the unique equilibrium.

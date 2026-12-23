@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Optimal Taxation with Multidimensional Private Information: Joint Taxation, the Onset of Pooling, and Equilibrium Prices"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/optimal-taxation-multidimensional-private-information"
+abstract: "We study how a government should tax several sources of income of the same person when productivity in each source is private information and the tax may depend on all earnings. In a benchmark economy with independent, uniformly distributed productivities, quadratic effort cost and exponential welfare, we determine the optimal tax on two sources and prove its optimality against every tax. Its value is certified with an error below 10^(-12), and no two types choose the same earnings. At an optimum that separates types near the least productive one, that type's welfare weight is below d+1 times the average, where d is the number of sources. With two sources and unrestricted transfers there is one threshold in inequality aversion, between 1.324 and 1.326: all types separate up to it, and a positive share pools above it. In the benchmark all types separate with up to three sources, and a positive share pools with four or more. Separate taxes are never optimal there. With two sources they lose between 0.000553 and 0.000574 units of consumption per person. With many sources a tax on total earnings attains the first two terms of the loss from private information, and the further gain from joint taxation is of exact order sqrt(d)/log(d). When prices are endogenous, a price-indexed tax implements the optimum as the only equilibrium, while a nominal schedule can have a second one. Some proofs are computer-assisted and use exact or interval arithmetic. The paper has not yet been peer reviewed."
+keywords:
+  - "optimal income taxation"
+  - "multidimensional screening"
+  - "joint taxation"
+  - "bunching"
+  - "inequality aversion"
+  - "many income sources"
+  - "endogenous prices"
+  - "mechanism design"
+  - "computer-assisted proof"
+  - "redistribution"

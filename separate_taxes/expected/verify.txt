@@ -1,0 +1,5 @@
+Checked both continuum integrals with rational bounds, n = 256
+2.1970999 <= J* <= 2.1977521
+CE gap <= 0.0006522
+-0.1111250 <= W*(G=0) <= -0.1110525   welfare gap <= 0.0000725
+-0.3020690 <= W*(G=1) <= -0.3018720   welfare gap <= 0.0001970

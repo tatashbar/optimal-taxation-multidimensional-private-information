@@ -1,0 +1,9 @@
+Tiles by inverse half-width [(64, 408), (128, 450), (256, 74), (512, 53)]
+Area 1 residual sup x 10^12 <= 8038397
+Residual L2 x 10^12 <= 231934
+PASS  continuum trial and residual bounds
+Trial CE shift x 10^15 in 1697673342456099 1697673342456130
+Trial normalization x 10^15 in 1000000000005266 1000000000005267
+Optimal CE x 10^15 in 1697673342450832 1697673342451313
+Optimal welfare x 10^15 in -183109060900376 -183109060900287
+PASS  reported allocation, CE, trial budget, regret and welfare enclosures

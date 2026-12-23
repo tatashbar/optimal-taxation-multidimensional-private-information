@@ -1,0 +1,3 @@
+PASS  four sources: CE in (3.8975158,3.8975322), feasible shape gap < 1.15e-7
+PASS  all four-source atoms together < 27 ppm, collision < 7.29e-10
+PASS  no atom of mass .003 for any feasible schedule within 1.5e-7 of optimal CE

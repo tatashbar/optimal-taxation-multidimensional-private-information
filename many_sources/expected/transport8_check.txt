@@ -1,0 +1,4 @@
+Weighted one-coordinate divergences and variances: 117
+Tangent loss identities: 729
+Weighted mix and lottery square decompositions: 357
+PASS

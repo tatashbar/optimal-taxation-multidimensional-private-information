@@ -1,0 +1,11 @@
+PASS 2 104 156 minimum endpoint (1e-16 units) 26328677737007 mass upper (1e-16 units) 9418188054234068
+PASS 3 79 130 minimum endpoint (1e-16 units) 18944414357974 mass upper (1e-16 units) 9839944724858847
+PASS 4 65 117 minimum endpoint (1e-16 units) 21621874553169 mass upper (1e-16 units) 9877001166374362
+PASS 5 55 108 minimum endpoint (1e-16 units) 21567393359908 mass upper (1e-16 units) 9868198694396924
+PASS 6 48 100 minimum endpoint (1e-16 units) 13018032280724 mass upper (1e-16 units) 9976814028317190
+PASS 7 43 100 minimum endpoint (1e-16 units) 17805618230334 mass upper (1e-16 units) 9101976428291169
+PASS 8 39 96 minimum endpoint (1e-16 units) 13562266752460 mass upper (1e-16 units) 8879377656354125
+PASS 9 36 91 minimum endpoint (1e-16 units) 18745040759322 mass upper (1e-16 units) 8963161379889061
+PASS 10 33 87 minimum endpoint (1e-16 units) 15735863819719 mass upper (1e-16 units) 8990146389565106
+PASS dimension five, rates in 1/1000 units 1000 1010 endpoint, mass cap (1e-16 units) 5354379829734 9984486364361990
+PASS dimension five, rates in 1/1000 units 1010 1080 endpoint, mass cap (1e-16 units) 40903050043205 9926094293064676
