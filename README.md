@@ -2,7 +2,7 @@
 
 Tohid Atashbar. Version 1.0, 23 December 2026. Not yet peer reviewed.
 
-DOI: to be added after the first release
+DOI (all versions): [10.5281/zenodo.25552600](https://doi.org/10.5281/zenodo.25552600). Version 1.0: [10.5281/zenodo.25552601](https://doi.org/10.5281/zenodo.25552601).
 
 We study how a government should tax several sources of income of the same person when productivity in each source is private information and the tax may depend on all earnings. In a benchmark economy with independent, uniformly distributed productivities, quadratic effort cost and exponential welfare, we determine the optimal tax on two sources and prove its optimality against every tax. Its value is certified with an error below 10^(-12), and no two types choose the same earnings. At an optimum that separates types near the least productive one, that type's welfare weight is below d+1 times the average, where d is the number of sources. With two sources and unrestricted transfers there is one threshold in inequality aversion, between 1.324 and 1.326: all types separate up to it, and a positive share pools above it. In the benchmark all types separate with up to three sources, and a positive share pools with four or more. Separate taxes are never optimal there. With two sources they lose between 0.000553 and 0.000574 units of consumption per person. With many sources a tax on total earnings attains the first two terms of the loss from private information, and the further gain from joint taxation is of exact order sqrt(d)/log(d). When prices are endogenous, a price-indexed tax implements the optimum as the only equilibrium, while a nominal schedule can have a second one. Some proofs are computer-assisted and use exact or interval arithmetic. The paper has not yet been peer reviewed.
 
@@ -52,4 +52,4 @@ Text, coefficient files and saved outputs: CC BY 4.0. Programs: MIT. See `LICENS
 
 ## How to cite
 
-Atashbar, T. (2026). *Optimal Taxation with Multidimensional Private Information. Joint Taxation, the Onset of Pooling, and Equilibrium Prices.* Version 1.0, 23 December 2026. https://github.com/tatashbar/optimal-taxation-multidimensional-private-information. See `CITATION.cff`.
+Atashbar, T. (2026). *Optimal Taxation with Multidimensional Private Information. Joint Taxation, the Onset of Pooling, and Equilibrium Prices.* Version 1.0, 23 December 2026. https://doi.org/10.5281/zenodo.25552600 (all versions); https://github.com/tatashbar/optimal-taxation-multidimensional-private-information. See `CITATION.cff`.
